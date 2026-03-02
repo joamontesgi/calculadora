@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <input type="number" id="a1" onchange="sumar()">
+    <input type="number" id="a2" onchange="sumar()">
+    <select id="operacion" onchange="sumar()">
+        <option value="+">Suma</option>
+        <option value="-">Resta</option>
+        <option value="*">Multiplicación</option>
+        <option value="/">División</option>
+    </select>
+    <input type="password" id="pass" onchange="validar_password()"id="">
+    <div id="verificar">
+        Aquí viene la validación
+    </div>
+    <script src="calculadora.js"></script>
+</body>
+</html>
